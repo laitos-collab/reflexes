@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.laitos-collab.reflexes",
+  "name": "Duel de reflexes",
+  "version": "0.1.0",
+  "api_version": "27.12.0",
+  "description": "A western duel: wait for FEU !, then shoot first. Beware of the bluffs. Solo against the bot or two players.",
+  "author": "laitos-collab"
+}
